@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="categorias">
+        <item>Família</item>
+        <item>Amigos</item>
+        <item>Trabalho</item>
+        <item>Outros</item>
+    </string-array>
+    <string-array name="filtro_categorias">
+        <item>Todas</item>
+        <item>Família</item>
+        <item>Amigos</item>
+        <item>Trabalho</item>
+        <item>Outros</item>
+    </string-array>
+    <string-array name="ordenacao_nome">
+        <item>Nome (A–Z)</item>
+        <item>Nome (Z–A)</item>
+    </string-array>
+</resources>

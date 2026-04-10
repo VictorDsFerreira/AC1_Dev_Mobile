@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Gerenciador de Contatos</string>
+    <string name="cadastro_titulo">Cadastro de contatos</string>
+    <string name="label_nome">Nome</string>
+    <string name="label_telefone">Telefone</string>
+    <string name="label_email">E-mail</string>
+    <string name="label_categoria">Categoria</string>
+    <string name="label_cidade">Cidade</string>
+    <string name="label_favorito">Favorito?</string>
+    <string name="btn_salvar">Salvar</string>
+    <string name="lista_titulo">Contatos</string>
+    <string name="label_filtro_categoria">Filtro por categoria</string>
+    <string name="msg_preencha_obrigatorios">Preencha nome, telefone e e-mail.</string>
+    <string name="menu_excluir">Excluir</string>
+    <string name="btn_novo_contato">Novo contato</string>
+    <string name="title_cadastro">Cadastro</string>
+    <string name="title_edicao">Editar contato</string>
+    <string name="label_somente_favoritos">Somente favoritos</string>
+    <string name="hint_busca_nome">Buscar por nome</string>
+    <string name="label_ordenacao">Ordenação</string>
+</resources>
